@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "react-image-gallery": "^1.4.0",
+    "react-image-magnify": "^2.7.4",
+    "react-photo-gallery": "^8.0.0"
+  }
+}
